@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Rafa</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="icon" href="https://cdn-icons-png.flaticon.com/512/2111/2111432.png">
+    <style>
+        body {
+            background-color: #0a192f;
+            color: #f1f1f1;
+            line-height: 1.6;
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background: linear-gradient(135deg, #0a192f, #2a5298);
+            color: #f1f1f1;
+        }
+
+        .neon-text {
+            color: #0d6efd;
+            text-shadow: 0 0 10px #7b7979, 0 0 20px #7b7979;
+        }
+
+        aside {
+            text-decoration-color: aliceblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark px-3">
+        <a class="navbar-brand fw-bold neon-text" href="#">Rafa.de v
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7jJ178QA_bSiR_rMNmJmqGi3Gc8RIcXA4wQ&s"
+                width="24" alt="V"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+            <ul class="navbar-nav ms-auto">
+                <li class="text-white"><a class="nav-link" href="#inicio">Inicio</a></li>
+                <li class="text-white"><a class="nav-link" href="#habilidades">Habilidades</a></li>
+                <li class="text-white"><a class="nav-link" href="#proyectos">Proyectos</a></li>
+                <li class="text-white"><a class="nav-link" href="#Contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+
+    <header id="inicio" class="vh-100 d-flex flex-column justify-content-center align-items-center text-center">
+        <img src="batman.png" alt="Foto de Perfil" class="rounded-circle mb-4" width="500">
+        <h1 class="display-4 fw-bold"> <span class="neon-text"> Hola soy </span> <span class="neon-text">Rafa</span>
+        </h1>
+        <h1><span class="neon-text"> A la vez soy batman</span></h1>
+        <p class="lead">Desarrollador Web | Creativo | Loco por la tecnología</p>
+        <div>
+            <a href=" #habilidades " class="btn btn-primary btn-lg mt-3 shadow"> Ver mis habilidades </a>
+            <a href=" #proyectos " class="btn btn-primary btn-lg mt-3 shadow"> Ver mis proyectos </a>
+            <a href=" #Contacto " class="btn btn-primary btn-lg mt-3 shadow"> Ver mis Contactos </a>
+        </div>
+
+
+    </header>
+
+
+    <section id="habilidades" class="container my-5">
+        <h2 class="fw-bold mb-4 neon-text text-center">Habilidades</h2>
+        <div class="row g-4">
+            <div class="col-md-3">
+                <div class="card p-4 h-100 shadow-sm">
+                    <h3 class="h5 fw-bold">Frontend</h3>
+                    <p>HTML5, CSS, JavaScript</p>
+                    <img src="css.jpg" class="card-img-top" alt="css">
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card p-4 h-100 shadow-sm">
+                    <h3 class="h5 fw-bold">Backend</h3>
+                    <p>Node.js, MySQL</p>
+                    <img src="node.png" class="card-img-top" alt="node">
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card p-4 h-100 shadow-sm">
+                    <h3 class="h5 fw-bold">Otros</h3>
+                    <p>Git / GitHub</p>
+                    <img src="git.png" class="card-img-top" alt="git">
+                </div>
+            </div>
+            <div class="col-md-3">
+                <div class="card p-4 h-100 shadow-sm">
+                    <h3 class="h5 fw-bold">Hobbies</h3>
+                    <p>Estudiar, Futbol, MMA, Videojuegos</p>
+                    <img src="mma.jpg" class="card-img-top" alt="mma">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="proyectos" class="container my-5">
+        <header class="mb-4 text-center">
+            <h2  class="fw-bold mb-4 neon-text text-center">Mis Proyectos</h2>
+            <p class="text-white">Una muestra de lo que he construido</p>
+        </header>
+
+        <div class="row g-4">
+            <article class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Proyecto 1</h3>
+                        <p class="card-text">Este fue una actividad de clase donde empezamos a probar unas cosas este es
+                            mi primera prueba</p>
+                        <a href="https://github.com/apalomino10-gif/Primer-intento" target="_blank"
+                            class="btn btn-outline-primary">
+                            Ver Proyecto
+                        </a>
+                        <img src="Proyecto1.png" class="card-img-top" alt="Proyecto 1">
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Proyecto 2</h3>
+                        <p class="card-text">Este fue una Practica chiquita que hice con el profe en
+                            la hora de clase sobre de tener mi curriculum.</p>
+                        <a href="https://github.com/apalomino10-gif/Mi-primer-proyecto" target="_blank"
+                            class="btn btn-outline-primary">
+                            Ver Proyecto
+                        </a>
+                        <img src="Curri.png" class="card-img-top" alt="Proyecto 2">
+                    </div>
+                </div>
+            </article>
+
+            <article class="col-md-6 col-lg-4">
+                <div class="card h-100 shadow-sm">
+                    <div class="card-body">
+                        <h3 class="card-title h5">Proyecto 3</h3>
+                        <p class="card-text">Este es una parte que me toco cuando hicimos trabajo en equipo en 
+                            clase donde me toco ayudar y guiar a mi compañero gael</p>
+                        <a href="https://github.com/apalomino10-gif/Trabajo-en-equipo-de-clase" target="_blank"
+                            class="btn btn-outline-primary">
+                            Ver Proyecto
+                        </a>
+                        <img src="Perfil.png" class="card-img-top" alt="Proyecto 3">
+                    </div>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <aside>
+        <section id="Contacto" class="container my-5">
+            <header class="mb-4 text-center">
+                <h2 class="fw-bold mb-4 neon-text text-center">Mis Contactos</h2>
+                <p class="text-white">Mis redes sociales</p>
+                <p>Email: <a href="mailto:rafa@example.com"
+                        class="text-decoration-none text-primary">rafa@example.com</a></p>
+                <a>
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXwuNxN0yCS3oLHr27AouQM2vddf6BtXy8Tg&s"
+                        width="24" alt="Telefono"> Telefono: 3131913445 </a>
+                <h5 class="mt-3">Redes sociales</h5>
+                <ul class="list-unstyled">
+                    <li>
+                        <div class="d-flex justify-content-center gap-3">
+                            <a href="https://github.com/tuusuario" target="_blank" class="text-white text-primary">
+                                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111432.png" width="24"
+                                    alt="GitHub"> GitHub
+                            </a>
+
+                            <a href="https://www.linkedin.com/in/tuusuario" target="_blank"
+                                class="text-white text-primary">
+                                <img src="https://cdn-icons-png.flaticon.com/512/145/145807.png" width="24"
+                                    alt="LinkedIn"> LinkedIn
+                            </a>
+
+                            <a href="https://twitter.com/@ALEXISRAFA56481" target="_blank"
+                                class="text-white text-primary">
+                                <img src="https://cdn-icons-png.flaticon.com/512/733/733579.png" width="24"
+                                    alt="Twitter"> Twitter
+                            </a>
+
+                            <a href="https://www.facebook.com/AlexisRafaelPalomino" target="_blank"
+                                class="text-white text-primary">
+                                <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" width="24"
+                                    alt="Facebook"> Facebook
+                            </a>
+
+                            <a href="https://www.instagram.com/palominoxtreme_22" target="_blank"
+                                class="text-white text-primary">
+                                <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" width="24"
+                                    alt="Instagram"> Instagram
+                            </a>
+                    </li>
+                </ul>
+            </header>
+        </section>
+    </aside>
+
+</body>
+
+</html>
